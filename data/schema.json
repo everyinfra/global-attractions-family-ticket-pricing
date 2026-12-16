@@ -1,0 +1,290 @@
+{
+  "repo": "global-attractions-family-ticket-pricing",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "global_attractions_family_ticket_pricing.parquet",
+      "rows": 1241,
+      "bytes": 349677,
+      "columns": [
+        {
+          "column": "institution",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "country",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "website",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "page_url",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "kind",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "record_type",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "quote",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column07",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column08",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column09",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column10",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "pattern",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "adults",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "children",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "price_text",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column11",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column12",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column13",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column14",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column15",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column16",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column17",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column18",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column19",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column20",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column21",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column22",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column23",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column24",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column25",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column26",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column27",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column28",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column29",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "record_id",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "source_id",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "institution_type",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "city",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "country_code",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "continent",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "product_name",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "product_term",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "price_amount",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "price_currency",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "price_channel",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "min_adults",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "max_adults",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "min_children",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "max_children",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "child_age_min",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "child_age_max",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "age_bound_note",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "extra_child_rule",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "must_be_related",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "accompanied_by",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "must_enter_together",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "names_on_ticket",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "source_url",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "source_language",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "retrieved_on",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "kinship_quote",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "age_quote",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "notes",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "id",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "url",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "status",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "bytes",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "final_url",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "error",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    }
+  ]
+}
